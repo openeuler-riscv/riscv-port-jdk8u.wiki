@@ -1,6 +1,6 @@
 ### 1.编译环境搭建
 #### 1.1 交叉编译环境
-当没有实体开发板或开发板性能较弱的时候可以使用x86的主机交叉编译的方法进行构建。
+当没有实体开发板或开发板性能较弱的时候，可以使用x86的主机交叉编译的方法进行构建。
 
 构建工具链和编译所需额外库可以参考：https://github.com/openeuler-mirror/bishengjdk-11/blob/risc-v/BUILDING.md
 
@@ -52,7 +52,7 @@ bash configure \
 --with-freetype-lib=<path-to-toolchain>/sysroot/usr/lib \
 --with-extra-cflags="-Wno-error" 
 ```
-将上述<path-to-xx>替换成实际路径即可。
+将命令中的`<path-to-xx>`替换成实际路径即可。
 ##### 2.4.2 native编译configure
 ```
 bash configure \
