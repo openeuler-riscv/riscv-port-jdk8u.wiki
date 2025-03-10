@@ -41,6 +41,6 @@ bash configure \
 
 #### make构建
 ```
-$ make JOBS=$(nproc/2) CONF=linux-riscv64-normal-core-release all
+$ make JOBS=$(nproc/2) CONF=linux-riscv64-normal-core-release images
 ```
 生成的镜像位于`build/linux-riscv64-normal-core-release/images/j2sdk-image`
