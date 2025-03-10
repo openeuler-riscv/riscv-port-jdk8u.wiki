@@ -1,5 +1,5 @@
 > 注意需要先按照 [Preparation](https://github.com/openeuler-riscv/riscv-port-jdk8u/wiki/Preparation) 构建好编译环境
-### 1.zero VM构建
+### zero VM构建
 #### 1.1 获取bootjdk(交叉编译)
 ```
 $ wget https://mirrors.tuna.tsinghua.edu.cn/Adoptium/8/jdk/x64/linux/OpenJDK8U-jdk_x64_linux_hotspot_8u442b06.tar.gz
