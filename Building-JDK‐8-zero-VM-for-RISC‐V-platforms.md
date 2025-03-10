@@ -6,17 +6,10 @@ $ tar -xzvf OpenJDK8U-jdk_x64_linux_hotspot_8u442b06.tar.gz
 ```
 #### 1.2 获取jdk源码
 ```
-$ git clone -b master https://github.com/openeuler-riscv/riscv-port-jdk8u.git
+$ git clone -b zero-riscv64 https://github.com/openeuler-riscv/riscv-port-jdk8u.git
 ```
-#### 1.3 添加risc-v的zero支持
-```
-$ cd riscv-port-jdk8u
-$ wget https://gitee.com/src-openeuler/openjdk-1.8.0/raw/bfc1063e9760d5dc8b26e97a2a896a1f98770924/add-riscv64-support.patch
-$ git apply add-riscv64-support.patch
-$ bash common/autoconf/autogen.sh
-```
-#### 1.4 编译命令(两种情况，选择对应的方式即可)
-##### 1.4.1 交叉编译configure
+#### 1.3 编译命令(两种情况，选择对应的方式即可)
+##### 1.3.1 交叉编译configure
 ```
 CC=<path-to-toolchain>/riscv64-unknown-linux-gnu-gcc \
 CXX=<path-to-toolchain>/riscv64-unknown-linux-gnu-g++ \
@@ -35,7 +28,7 @@ bash configure \
 --with-extra-cflags="-Wno-error" 
 ```
 将命令中的`<path-to-xx>`替换成实际路径即可。
-##### 1.4.2 native编译configure
+##### 1.3.2 native编译configure
 ```
 bash configure \
 --with-jvm-variants=zero \
@@ -43,7 +36,7 @@ bash configure \
 --with-native-debug-symbols=none \
 --with-extra-cflags="-Wno-error" 
 ```
-##### 1.5 make构建
+##### 1.4 make构建
 ```
 $ make JOBS=$(nproc/2) CONF=linux-riscv64-normal-zero-release all
 ```
